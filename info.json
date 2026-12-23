@@ -61,8 +61,7 @@
           "map_url": ""
         }
       ],
-      "search_kw": "리쿠로 치즈케이크 오사카",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "551-butaman",
@@ -106,8 +105,7 @@
           "map_url": ""
         }
       ],
-      "search_kw": "551 호라이 오사카",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "tsukigesho",
@@ -165,8 +163,7 @@
           "map_url": ""
         }
       ],
-      "search_kw": "츠키게쇼 오사카",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "dojima-roll",
@@ -210,8 +207,7 @@
           "map_url": ""
         }
       ],
-      "search_kw": "도지마롤 오사카",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "yamazaki-nv-700",
@@ -247,8 +243,7 @@
       ],
       "where_to_buy": [],
       "volume_ml": 700,
-      "search_kw": "야마자키 오사카 구매",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "yamazaki-nv-180",
@@ -284,8 +279,7 @@
       ],
       "where_to_buy": [],
       "volume_ml": 180,
-      "search_kw": "야마자키 180ml",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "yamazaki-12",
@@ -321,8 +315,7 @@
       ],
       "where_to_buy": [],
       "volume_ml": 700,
-      "search_kw": "야마자키 12년 오사카",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "yamazaki-story-2026",
@@ -358,8 +351,7 @@
       ],
       "where_to_buy": [],
       "volume_ml": 700,
-      "search_kw": "야마자키 2026 에디션",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "hakushu-nv-700",
@@ -395,8 +387,7 @@
       ],
       "where_to_buy": [],
       "volume_ml": 700,
-      "search_kw": "하쿠슈 오사카 구매",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "hibiki-jh",
@@ -440,8 +431,7 @@
         }
       ],
       "volume_ml": 700,
-      "search_kw": "히비키 하모니 간사이공항 면세",
-      "reviews": []
+      "blog": []
     },
     {
       "id": "yamazaki-distillery",
@@ -485,8 +475,7 @@
           "map_url": ""
         }
       ],
-      "search_kw": "야마자키 증류소 견학",
-      "reviews": []
+      "blog": []
     }
   ],
   "notes": {
