@@ -30,7 +30,7 @@
       "image": "",
       "quantity": "1판(6호, 직경 18cm)",
       "price": {
-        "amount": 1065,
+        "amount": 1165,
         "currency": "JPY",
         "tax": "incl"
       },
@@ -40,11 +40,11 @@
         "address": ""
       },
       "map_url": "",
-      "official_url": "",
+      "official_url": "https://www.rikuro.co.jp/cheesecake/",
       "affiliate_url": "",
       "source": {
-        "title": "プライシー 価格記事(2025-02-20 価格改定 반영)",
-        "url": "https://www.pricey.jp/web/articles/3288"
+        "title": "리쿠로 오지상 공식 제품 정보",
+        "url": "https://www.rikuro.co.jp/cheesecake/"
       },
       "checked_at": "2026-12-23",
       "status": "published",
