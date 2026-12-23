@@ -2,45 +2,240 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "나름이 정보 탭 데이터",
   "type": "object",
-  "required": ["version", "labels", "items"],
+  "required": [
+    "version",
+    "labels",
+    "items"
+  ],
   "properties": {
-    "version": {"const": 1},
-    "labels": {"type": "object", "description": "영문 코드 → 화면에 보일 한국어 이름 (country, city, category, price_type)"},
-    "notes": {"type": "object", "description": "카테고리 코드별 안내 문구 (예: whisky)"},
+    "version": {
+      "const": 1
+    },
+    "labels": {
+      "type": "object",
+      "description": "영문 코드 → 화면에 보일 한국어 이름 (country, city, category, price_type)"
+    },
+    "notes": {
+      "type": "object",
+      "description": "카테고리 코드별 안내 문구 (예: whisky)"
+    },
     "items": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "country", "city", "category", "name", "description", "price", "price_type", "source", "checked_at", "status"],
+        "required": [
+          "id",
+          "country",
+          "city",
+          "category",
+          "name",
+          "description",
+          "price",
+          "price_type",
+          "source",
+          "checked_at",
+          "status"
+        ],
         "properties": {
-          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$", "description": "주소 끝부분. 한 번 정하면 바꾸지 않는다"},
-          "country": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"},
-          "city": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"},
-          "category": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"},
-          "name": {"type": "string", "description": "현지 상품명"},
-          "name_ko": {"type": "string", "description": "한국어 상품명"},
-          "description": {"type": "string"},
-          "image": {"type": "string", "description": "https 주소. 사용 허락을 받은 이미지만. 없으면 빈칸"},
-          "quantity": {"type": "string", "description": "용량·수량 (예: 700ml · 43%, 6개입)"},
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,60}$",
+            "description": "주소 끝부분. 한 번 정하면 바꾸지 않는다"
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"
+          },
+          "city": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"
+          },
+          "category": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"
+          },
+          "name": {
+            "type": "string",
+            "description": "현지 상품명"
+          },
+          "name_ko": {
+            "type": "string",
+            "description": "한국어 상품명"
+          },
+          "description": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string",
+            "description": "https 주소. 사용 허락을 받은 이미지만. 없으면 빈칸"
+          },
+          "quantity": {
+            "type": "string",
+            "description": "용량·수량 (예: 700ml · 43%, 6개입)"
+          },
           "price": {
             "type": "object",
-            "required": ["amount", "currency"],
+            "required": [
+              "amount",
+              "currency"
+            ],
             "properties": {
-              "amount": {"type": ["number", "null"]},
-              "currency": {"type": "string", "description": "JPY, KRW, USD"},
-              "tax": {"enum": ["incl", "excl", ""]}
+              "amount": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "currency": {
+                "type": "string",
+                "description": "JPY, KRW, USD"
+              },
+              "tax": {
+                "enum": [
+                  "incl",
+                  "excl",
+                  ""
+                ]
+              }
             }
           },
-          "price_type": {"enum": ["list", "online", "store", "duty_free"]},
-          "store": {"type": "object", "properties": {"name": {"type": "string"}, "address": {"type": "string"}}},
-          "map_url": {"type": "string", "description": "https 주소. 비우면 매장명+주소로 구글 지도 검색 링크를 자동으로 만든다"},
-          "official_url": {"type": "string"},
-          "affiliate_url": {"type": "string", "description": "상품과 정확히 같은 제품일 때만. whisky 카테고리는 넣어도 화면에 표시하지 않는다"},
-          "source": {"type": "object", "required": ["title", "url"], "properties": {"title": {"type": "string"}, "url": {"type": "string"}}},
-          "checked_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-          "status": {"enum": ["published", "draft", "hidden"]}
+          "price_type": {
+            "enum": [
+              "list",
+              "online",
+              "store",
+              "duty_free"
+            ]
+          },
+          "store": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "address": {
+                "type": "string"
+              }
+            }
+          },
+          "map_url": {
+            "type": "string",
+            "description": "https 주소. 비우면 매장명+주소로 구글 지도 검색 링크를 자동으로 만든다"
+          },
+          "official_url": {
+            "type": "string"
+          },
+          "affiliate_url": {
+            "type": "string",
+            "description": "상품과 정확히 같은 제품일 때만. whisky 카테고리는 넣어도 화면에 표시하지 않는다"
+          },
+          "source": {
+            "type": "object",
+            "required": [
+              "title",
+              "url"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              }
+            }
+          },
+          "checked_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "status": {
+            "enum": [
+              "published",
+              "draft",
+              "hidden"
+            ]
+          },
+          "volume_ml": {
+            "type": "number",
+            "description": "술 용량(ml). 면세 계산기에 쓰인다"
+          },
+          "tips": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "알아 두면 좋은 점. 검색으로 안 나오는 실용 정보 위주"
+          },
+          "where_to_buy": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "area": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string",
+                  "description": "전문점, 역, 공항, 공항 면세, 백화점, 증류소 등"
+                },
+                "note": {
+                  "type": "string"
+                },
+                "map_url": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "살 수 있는 곳. 가격 없이 장소만. 확인된 곳만"
+          },
+          "search_kw": {
+            "type": "string",
+            "description": "네이버 블로그·카페 최신순 검색에 쓰는 한국어 검색어. 링크는 사이트가 자동으로 만든다"
+          },
+          "reviews": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "url",
+                "date"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string",
+                  "description": "네이버 블로그, 네이버 카페, 인스타그램 등"
+                },
+                "date": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                }
+              }
+            },
+            "description": "직접 골라 둔 최신 후기 글. 최근 3개월 안 글만, 최대 3개"
+          }
         }
       }
+    },
+    "fx": {
+      "type": "object",
+      "description": "면세 계산기 환율 (1달러=몇 엔)"
+    },
+    "customs": {
+      "type": "object",
+      "description": "한국 입국 면세 안내 문구와 출처"
     }
   }
 }

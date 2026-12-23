@@ -1,212 +1,511 @@
 {
   "version": 1,
   "labels": {
-    "country": {"japan": "일본"},
-    "city": {"osaka": "오사카"},
-    "category": {"souvenirs": "기념품", "whisky": "위스키"},
-    "price_type": {"list": "정가(제조사 희망소매가)", "online": "온라인", "store": "현지 매장", "duty_free": "공항 면세"}
+    "country": {
+      "japan": "일본"
+    },
+    "city": {
+      "osaka": "오사카"
+    },
+    "category": {
+      "souvenirs": "기념품",
+      "whisky": "위스키"
+    },
+    "price_type": {
+      "list": "정가(제조사 희망소매가)",
+      "online": "온라인",
+      "store": "현지 매장",
+      "duty_free": "공항 면세"
+    }
   },
   "items": [
     {
       "id": "rikuro-cheesecake",
-      "country": "japan", "city": "osaka", "category": "souvenirs",
+      "country": "japan",
+      "city": "osaka",
+      "category": "souvenirs",
       "name": "りくろーおじさん 焼きたてチーズケーキ",
       "name_ko": "리쿠로 오지상 갓 구운 치즈케이크",
       "description": "1984년부터 오사카에서 팔아 온 수플레 치즈케이크. 직경 18cm(6호) 한 판이 약 6인분이에요. 바닥에 건포도가 깔려 있어요. 냉장 보관 시 3일 이내에 먹어야 해서 귀국 직전에 사는 게 좋아요.",
       "image": "",
       "quantity": "1판(6호, 직경 18cm)",
-      "price": {"amount": 1065, "currency": "JPY", "tax": "incl"},
+      "price": {
+        "amount": 1065,
+        "currency": "JPY",
+        "tax": "incl"
+      },
       "price_type": "store",
-      "store": {"name": "りくろーおじさんの店 なんば本店", "address": ""},
+      "store": {
+        "name": "りくろーおじさんの店 なんば本店",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "",
       "affiliate_url": "",
-      "source": {"title": "プライシー 価格記事(2025-02-20 価格改定 반영)", "url": "https://www.pricey.jp/web/articles/3288"},
+      "source": {
+        "title": "プライシー 価格記事(2025-02-20 価格改定 반영)",
+        "url": "https://www.pricey.jp/web/articles/3288"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "냉장 보관 3일 이내에 먹어야 해요. 귀국 직전에 사는 게 좋아요.",
+        "한 판(직경 18cm)이 약 6인분이에요."
+      ],
+      "where_to_buy": [
+        {
+          "name": "りくろーおじさんの店 なんば本店",
+          "area": "난바",
+          "type": "전문점",
+          "note": "",
+          "map_url": ""
+        }
+      ],
+      "search_kw": "리쿠로 치즈케이크 오사카",
+      "reviews": []
     },
     {
       "id": "551-butaman",
-      "country": "japan", "city": "osaka", "category": "souvenirs",
+      "country": "japan",
+      "city": "osaka",
+      "category": "souvenirs",
       "name": "551蓬莱 豚まん",
       "name_ko": "551 호라이 돼지고기 찐빵",
       "description": "오사카 역·백화점 지하 곳곳에 있는 551 호라이의 대표 메뉴. 2026년 9월 1일 가격 인상 후 10개입이 2,500엔이에요. 2개·4개·6개입도 있어요(인상 후 가격은 매장에서 확인). 냄새가 강해서 신칸센·비행기 안에서는 주의하세요.",
       "image": "",
       "quantity": "10개입",
-      "price": {"amount": 2500, "currency": "JPY", "tax": ""},
+      "price": {
+        "amount": 2500,
+        "currency": "JPY",
+        "tax": ""
+      },
       "price_type": "store",
-      "store": {"name": "551蓬莱 戎橋本店", "address": ""},
+      "store": {
+        "name": "551蓬莱 戎橋本店",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "",
       "affiliate_url": "",
-      "source": {"title": "LNEWS: 蓬莱 9月1日から価格改定(2026-08-19)", "url": "https://www.lnews.jp/2026/08/s0819703.html"},
+      "source": {
+        "title": "LNEWS: 蓬莱 9月1日から価格改定(2026-08-19)",
+        "url": "https://www.lnews.jp/2026/08/s0819703.html"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "냄새가 강해서 신칸센·비행기 안에서 먹기는 눈치가 보여요.",
+        "2026년 9월 1일에 가격이 올랐어요. 2·4·6개입 가격은 매장에서 확인하세요."
+      ],
+      "where_to_buy": [
+        {
+          "name": "551蓬莱 戎橋本店",
+          "area": "난바",
+          "type": "전문점",
+          "note": "",
+          "map_url": ""
+        }
+      ],
+      "search_kw": "551 호라이 오사카",
+      "reviews": []
     },
     {
       "id": "tsukigesho",
-      "country": "japan", "city": "osaka", "category": "souvenirs",
+      "country": "japan",
+      "city": "osaka",
+      "category": "souvenirs",
       "name": "青木松風庵 みるく饅頭 月化粧",
       "name_ko": "아오키 쇼후안 밀크 만주 츠키게쇼",
       "description": "연유 반죽에 우유 앙금을 넣어 구운 오사카 대표 만주. 유통기한이 약 80일이라 선물용으로 오래 두기 좋아요. 1개 160엔, 10개입 1,600엔, 16개입 2,560엔도 있어요.",
       "image": "",
       "quantity": "6개입",
-      "price": {"amount": 990, "currency": "JPY", "tax": ""},
+      "price": {
+        "amount": 990,
+        "currency": "JPY",
+        "tax": ""
+      },
       "price_type": "store",
-      "store": {"name": "青木松風庵 月化粧 なんば店 (신오사카역·공항에도 판매)", "address": ""},
+      "store": {
+        "name": "青木松風庵 月化粧 なんば店 (신오사카역·공항에도 판매)",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "",
       "affiliate_url": "",
-      "source": {"title": "GLTJP 아오키 쇼후안 (시설 공식 확인 정보)", "url": "https://www.gltjp.com/ko/directory/item/12071/"},
+      "source": {
+        "title": "GLTJP 아오키 쇼후안 (시설 공식 확인 정보)",
+        "url": "https://www.gltjp.com/ko/directory/item/12071/"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "유통기한이 약 80일이라 오래 두고 나눠 주기 좋아요.",
+        "개별 포장이라 회사·학교에 돌리기 편해요."
+      ],
+      "where_to_buy": [
+        {
+          "name": "青木松風庵 月化粧 なんば店",
+          "area": "난바",
+          "type": "전문점",
+          "note": "갓 구운 츠키게쇼를 파는 매장",
+          "map_url": ""
+        },
+        {
+          "name": "JR 新大阪駅",
+          "area": "신오사카역",
+          "type": "역",
+          "note": "역 안 기념품 매장",
+          "map_url": ""
+        },
+        {
+          "name": "関西国際空港",
+          "area": "간사이공항",
+          "type": "공항",
+          "note": "공항 기념품 매장",
+          "map_url": ""
+        }
+      ],
+      "search_kw": "츠키게쇼 오사카",
+      "reviews": []
     },
     {
       "id": "dojima-roll",
-      "country": "japan", "city": "osaka", "category": "souvenirs",
+      "country": "japan",
+      "city": "osaka",
+      "category": "souvenirs",
       "name": "モンシェール 堂島ロール",
       "name_ko": "몽셰르 도지마 롤",
       "description": "2003년 오사카 도지마에서 태어난 한 바퀴 말이 롤케이크. 생크림이 가볍고 우유 향이 진해요. 백화점·역·공항에서 살 수 있고, 한 롤·하프·조각으로 고를 수 있어요. 아래 가격은 공식 온라인몰의 냉동 배송(송료 포함) 가격이에요.",
       "image": "",
       "quantity": "堂島バニラロール 1롤",
-      "price": {"amount": 3682, "currency": "JPY", "tax": "incl"},
+      "price": {
+        "amount": 3682,
+        "currency": "JPY",
+        "tax": "incl"
+      },
       "price_type": "online",
-      "store": {"name": "モンシェール 楽天市場店(공식)", "address": ""},
+      "store": {
+        "name": "モンシェール 楽天市場店(공식)",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "https://www.rakuten.co.jp/mon-cher/",
       "affiliate_url": "",
-      "source": {"title": "モンシェール 楽天市場店", "url": "https://www.rakuten.co.jp/mon-cher/"},
+      "source": {
+        "title": "モンシェール 楽天市場店",
+        "url": "https://www.rakuten.co.jp/mon-cher/"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "생크림 케이크라 냉장 보관이 필요해요. 들고 가는 시간을 생각해서 사세요.",
+        "한 롤·하프·조각으로 크기를 고를 수 있어요."
+      ],
+      "where_to_buy": [
+        {
+          "name": "モンシェール",
+          "area": "백화점·역·공항",
+          "type": "전문점",
+          "note": "매장 위치는 공식 사이트에서 확인",
+          "map_url": ""
+        }
+      ],
+      "search_kw": "도지마롤 오사카",
+      "reviews": []
     },
     {
       "id": "yamazaki-nv-700",
-      "country": "japan", "city": "osaka", "category": "whisky",
+      "country": "japan",
+      "city": "osaka",
+      "category": "whisky",
       "name": "サントリー シングルモルト 山崎",
       "name_ko": "산토리 싱글몰트 야마자키 (논에이지)",
       "description": "오사카부 시마모토정의 야마자키 증류소에서 만드는 싱글몰트. 일본 최초의 몰트위스키 증류소예요. 현지 소매점은 희망소매가보다 비싸게 팔거나 1인 1병 제한을 두는 곳이 많아요.",
       "image": "",
       "quantity": "700ml · 43%",
-      "price": {"amount": 7500, "currency": "JPY", "tax": "excl"},
+      "price": {
+        "amount": 7500,
+        "currency": "JPY",
+        "tax": "excl"
+      },
       "price_type": "list",
-      "store": {"name": "", "address": ""},
+      "store": {
+        "name": "",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html",
       "affiliate_url": "",
-      "source": {"title": "サントリー 製品情報 山崎", "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html"},
+      "source": {
+        "title": "サントリー 製品情報 山崎",
+        "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "현지 소매점은 희망소매가보다 비싸게 팔거나 1인 1병으로 제한하는 곳이 많아요."
+      ],
+      "where_to_buy": [],
+      "volume_ml": 700,
+      "search_kw": "야마자키 오사카 구매",
+      "reviews": []
     },
     {
       "id": "yamazaki-nv-180",
-      "country": "japan", "city": "osaka", "category": "whisky",
+      "country": "japan",
+      "city": "osaka",
+      "category": "whisky",
       "name": "サントリー シングルモルト 山崎 ベビー",
       "name_ko": "야마자키 작은 병",
       "description": "야마자키 논에이지의 180ml 작은 병. 맛보기용이나 가벼운 선물로 좋아요.",
       "image": "",
       "quantity": "180ml · 43%",
-      "price": {"amount": 2090, "currency": "JPY", "tax": "excl"},
+      "price": {
+        "amount": 2090,
+        "currency": "JPY",
+        "tax": "excl"
+      },
       "price_type": "list",
-      "store": {"name": "", "address": ""},
+      "store": {
+        "name": "",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html",
       "affiliate_url": "",
-      "source": {"title": "サントリー 製品情報 山崎", "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html"},
+      "source": {
+        "title": "サントリー 製品情報 山崎",
+        "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "작은 병이라 면세 용량(2L)을 거의 안 차지해요."
+      ],
+      "where_to_buy": [],
+      "volume_ml": 180,
+      "search_kw": "야마자키 180ml",
+      "reviews": []
     },
     {
       "id": "yamazaki-12",
-      "country": "japan", "city": "osaka", "category": "whisky",
+      "country": "japan",
+      "city": "osaka",
+      "category": "whisky",
       "name": "サントリー シングルモルト 山崎12年",
       "name_ko": "야마자키 12년",
       "description": "12년 이상 숙성한 야마자키 원액. 2003년 ISC에서 일본 위스키 최초로 금상을 받은 제품이에요. 50ml 미니어처(1,410엔, 세금 별도)도 있어요.",
       "image": "",
       "quantity": "700ml · 43%",
-      "price": {"amount": 16000, "currency": "JPY", "tax": "excl"},
+      "price": {
+        "amount": 16000,
+        "currency": "JPY",
+        "tax": "excl"
+      },
       "price_type": "list",
-      "store": {"name": "", "address": ""},
+      "store": {
+        "name": "",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html",
       "affiliate_url": "",
-      "source": {"title": "サントリー 製品情報 山崎", "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html"},
+      "source": {
+        "title": "サントリー 製品情報 山崎",
+        "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000099.html"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "50ml 미니어처(1,410엔, 세금 별도)도 있어요."
+      ],
+      "where_to_buy": [],
+      "volume_ml": 700,
+      "search_kw": "야마자키 12년 오사카",
+      "reviews": []
     },
     {
       "id": "yamazaki-story-2026",
-      "country": "japan", "city": "osaka", "category": "whisky",
+      "country": "japan",
+      "city": "osaka",
+      "category": "whisky",
       "name": "山崎 Story of the Distillery 2026 EDITION",
       "name_ko": "야마자키 스토리 오브 더 디스틸러리 2026",
       "description": "수량 한정판. 산토리 공식 추첨 판매가가 17,600엔이었어요(2026년 5월 26일·10월 6일 발매분). 추첨이 끝나면 시중에서는 이보다 비싸게 거래돼요.",
       "image": "",
       "quantity": "700ml · 43%",
-      "price": {"amount": 17600, "currency": "JPY", "tax": ""},
+      "price": {
+        "amount": 17600,
+        "currency": "JPY",
+        "tax": ""
+      },
       "price_type": "list",
-      "store": {"name": "", "address": ""},
+      "store": {
+        "name": "",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "https://www.suntory.co.jp/whisky/yamazaki/yamazaki_club/036/",
       "affiliate_url": "",
-      "source": {"title": "サントリー 山崎 Story of the Distillery 2026 EDITION", "url": "https://www.suntory.co.jp/whisky/yamazaki/yamazaki_club/036/"},
+      "source": {
+        "title": "サントリー 山崎 Story of the Distillery 2026 EDITION",
+        "url": "https://www.suntory.co.jp/whisky/yamazaki/yamazaki_club/036/"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "추첨 판매가 끝나면 시중에서 더 비싸게 거래돼요."
+      ],
+      "where_to_buy": [],
+      "volume_ml": 700,
+      "search_kw": "야마자키 2026 에디션",
+      "reviews": []
     },
     {
       "id": "hakushu-nv-700",
-      "country": "japan", "city": "osaka", "category": "whisky",
+      "country": "japan",
+      "city": "osaka",
+      "category": "whisky",
       "name": "サントリー シングルモルト 白州",
       "name_ko": "산토리 싱글몰트 하쿠슈 (논에이지)",
       "description": "야마나시현 하쿠슈 증류소의 싱글몰트(오사카 생산품은 아니지만 오사카 매장·면세점에서 함께 많이 찾아요). 풋풋한 숲 향과 가벼운 스모키가 특징이에요.",
       "image": "",
       "quantity": "700ml · 43%",
-      "price": {"amount": 7500, "currency": "JPY", "tax": "excl"},
+      "price": {
+        "amount": 7500,
+        "currency": "JPY",
+        "tax": "excl"
+      },
       "price_type": "list",
-      "store": {"name": "", "address": ""},
+      "store": {
+        "name": "",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000100.html",
       "affiliate_url": "",
-      "source": {"title": "サントリー 製品情報 白州", "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000100.html"},
+      "source": {
+        "title": "サントリー 製品情報 白州",
+        "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000100.html"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "오사카가 아니라 야마나시 증류소 제품이에요."
+      ],
+      "where_to_buy": [],
+      "volume_ml": 700,
+      "search_kw": "하쿠슈 오사카 구매",
+      "reviews": []
     },
     {
       "id": "hibiki-jh",
-      "country": "japan", "city": "osaka", "category": "whisky",
+      "country": "japan",
+      "city": "osaka",
+      "category": "whisky",
       "name": "サントリーウイスキー 響 JAPANESE HARMONY",
       "name_ko": "히비키 재패니즈 하모니",
       "description": "야마자키·하쿠슈 몰트와 그레인을 섞은 블렌디드 위스키. 24면 커팅 병이 특징이에요. 공항 면세점 한정 'Master's Select'도 따로 있어요.",
       "image": "",
       "quantity": "700ml · 43%",
-      "price": {"amount": 8000, "currency": "JPY", "tax": "excl"},
+      "price": {
+        "amount": 8000,
+        "currency": "JPY",
+        "tax": "excl"
+      },
       "price_type": "list",
-      "store": {"name": "", "address": ""},
+      "store": {
+        "name": "",
+        "address": ""
+      },
       "map_url": "",
       "official_url": "https://www.suntory.co.jp/whisky/hibiki/portfolio/japaneseharmony/",
       "affiliate_url": "",
-      "source": {"title": "サントリー 製品情報 響", "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000114.html"},
+      "source": {
+        "title": "サントリー 製品情報 響",
+        "url": "https://www.suntory.co.jp/whisky/products/0000000038/0000000114.html"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "공항 면세점 한정 'Master's Select'가 따로 있어요."
+      ],
+      "where_to_buy": [
+        {
+          "name": "関西国際空港 免税店",
+          "area": "간사이공항 출국장",
+          "type": "공항 면세",
+          "note": "면세 한정판 'Master's Select' 판매처",
+          "map_url": ""
+        }
+      ],
+      "volume_ml": 700,
+      "search_kw": "히비키 하모니 간사이공항 면세",
+      "reviews": []
     },
     {
       "id": "yamazaki-distillery",
-      "country": "japan", "city": "osaka", "category": "whisky",
+      "country": "japan",
+      "city": "osaka",
+      "category": "whisky",
       "name": "サントリー山崎蒸溜所 (견학·숍)",
       "name_ko": "산토리 야마자키 증류소",
       "description": "1923년 지은 일본 최초의 몰트위스키 증류소. 유료 견학 투어(약 80분·120분)와 무료 '야마자키 위스키관'이 있고 모두 사전 예약제예요. 위스키관 안에 숍과 유료 시음 카운터가 있어요. JR 야마자키역·한큐 오야마자키역에서 걸어서 약 10분.",
       "image": "",
       "quantity": "",
-      "price": {"amount": null, "currency": "JPY", "tax": ""},
+      "price": {
+        "amount": null,
+        "currency": "JPY",
+        "tax": ""
+      },
       "price_type": "store",
-      "store": {"name": "サントリー山崎蒸溜所", "address": "大阪府三島郡島本町山崎5-2-1"},
+      "store": {
+        "name": "サントリー山崎蒸溜所",
+        "address": "大阪府三島郡島本町山崎5-2-1"
+      },
       "map_url": "",
       "official_url": "https://www.suntory.co.jp/factory/yamazaki/",
       "affiliate_url": "",
-      "source": {"title": "大阪観光局 OSAKA INFO / サントリー公式", "url": "https://osaka-info.jp/spot/suntory-yamazaki-distillery/"},
+      "source": {
+        "title": "大阪観光局 OSAKA INFO / サントリー公式",
+        "url": "https://osaka-info.jp/spot/suntory-yamazaki-distillery/"
+      },
       "checked_at": "2026-12-23",
-      "status": "published"
+      "status": "published",
+      "tips": [
+        "견학과 위스키관 입장 모두 사전 예약제예요. 예약이 빨리 차요.",
+        "JR 야마자키역·한큐 오야마자키역에서 걸어서 약 10분."
+      ],
+      "where_to_buy": [
+        {
+          "name": "サントリー山崎蒸溜所",
+          "area": "시마모토정",
+          "type": "증류소",
+          "note": "위스키관 안 숍·유료 시음 카운터",
+          "map_url": ""
+        }
+      ],
+      "search_kw": "야마자키 증류소 견학",
+      "reviews": []
     }
   ],
   "notes": {
     "whisky": "산토리는 2027년 4월 1일 출하분부터 야마자키·하쿠슈·히비키 등의 가격을 다시 올린다고 발표했어요(2026-11-05). 4월 이후에는 가격을 다시 확인해야 해요."
+  },
+  "fx": {
+    "jpy_per_usd": 156.7,
+    "source": {
+      "title": "Wise 미드마켓 환율",
+      "url": "https://wise.com/kr/currency-converter/usd-to-jpy-rate"
+    },
+    "checked_at": "2026-12-23"
+  },
+  "customs": {
+    "text": "한국 입국 때 술은 병 수와 관계없이 1인당 전체 용량 2L 이하, 총 가격 미화 400달러 이하까지 면세예요. 둘 중 하나라도 넘으면 신고해야 하고, 만 19세 미만은 술 면세가 없어요.",
+    "source": {
+      "title": "관세청 여행자 휴대품 면세범위",
+      "url": "https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=829&mi=2842"
+    },
+    "checked_at": "2026-12-23"
   }
 }
