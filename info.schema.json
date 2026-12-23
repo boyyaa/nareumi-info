@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "나름이 정보 탭 데이터",
+  "type": "object",
+  "required": ["version", "labels", "items"],
+  "properties": {
+    "version": {"const": 1},
+    "labels": {"type": "object", "description": "영문 코드 → 화면에 보일 한국어 이름 (country, city, category, price_type)"},
+    "notes": {"type": "object", "description": "카테고리 코드별 안내 문구 (예: whisky)"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "country", "city", "category", "name", "description", "price", "price_type", "source", "checked_at", "status"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$", "description": "주소 끝부분. 한 번 정하면 바꾸지 않는다"},
+          "country": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"},
+          "city": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"},
+          "category": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"},
+          "name": {"type": "string", "description": "현지 상품명"},
+          "name_ko": {"type": "string", "description": "한국어 상품명"},
+          "description": {"type": "string"},
+          "image": {"type": "string", "description": "https 주소. 사용 허락을 받은 이미지만. 없으면 빈칸"},
+          "quantity": {"type": "string", "description": "용량·수량 (예: 700ml · 43%, 6개입)"},
+          "price": {
+            "type": "object",
+            "required": ["amount", "currency"],
+            "properties": {
+              "amount": {"type": ["number", "null"]},
+              "currency": {"type": "string", "description": "JPY, KRW, USD"},
+              "tax": {"enum": ["incl", "excl", ""]}
+            }
+          },
+          "price_type": {"enum": ["list", "online", "store", "duty_free"]},
+          "store": {"type": "object", "properties": {"name": {"type": "string"}, "address": {"type": "string"}}},
+          "map_url": {"type": "string", "description": "https 주소. 비우면 매장명+주소로 구글 지도 검색 링크를 자동으로 만든다"},
+          "official_url": {"type": "string"},
+          "affiliate_url": {"type": "string", "description": "상품과 정확히 같은 제품일 때만. whisky 카테고리는 넣어도 화면에 표시하지 않는다"},
+          "source": {"type": "object", "required": ["title", "url"], "properties": {"title": {"type": "string"}, "url": {"type": "string"}}},
+          "checked_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+          "status": {"enum": ["published", "draft", "hidden"]}
+        }
+      }
+    }
+  }
+}
